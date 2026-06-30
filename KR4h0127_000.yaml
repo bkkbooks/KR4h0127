@@ -1,0 +1,21 @@
+canonical_identifier: bkk:krp/KR4h0127/krp/v1/juan/0
+seq: 0
+front:
+  text: 欽定四庫全書集部八
+  hash: sha256:2ca6b36e125227017052aabb38e83ed63103fdf152cf0be95bdfb58f63de9d79
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4h0127_WYG_000-1a, image: WYG1399/WYG1399-0595a.png}
+body:
+  text: 陳文紀總集類提要臣等謹案陳文紀八卷明梅鼎祚編南朝六代至陳而終文章亦至陳而極敝其時能自成家者詩惟陰鏗張正見文則徐陵沈炯以外惟江總所傳稍多而或久仕梁朝上承異代或晚歸隋主尚署前銜鼎祚兼其前後諸作割併於陳以足卷帙揆以所編他集未免自亂其例然鼎祚既取南北朝文通為編次茍闕其一代則源流始末有所未詳不得以泛濫譏也况永明天監相去未遙江左餘風往往而在韓栁未出以前王楊之麗製燕許之鴻篇多有取材於是者亦不能以其少而廢之矣乾隆四十四年七月恭校上總纂官臣紀昀臣陸錫熊臣孫士毅總校官臣陸費墀
+  hash: sha256:b45a8a97966c8dff34297eed3008eb83bdf36801c0f3c8f222060794e2f6af1c
+metadata:
+  title: 陳文紀
+  edition:
+    short: krp
+  base_edition: WYG
+  date: '2015-08-25 00:38:56.275859'
+  juan_title: 提要
+  source:
+    repository: kanripo
+    path: KR4h0127/KR4h0127_000.txt
+hash: sha256:44b6082846a056c4dbf075a5692e6c23f0dd65d4799e78e165f23f5fa3013e57
